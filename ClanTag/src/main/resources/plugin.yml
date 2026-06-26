@@ -1,0 +1,11 @@
+name: ClanTag
+version: 1.0.0
+main: de.clantag.ClanTagPlugin
+api-version: '1.21'
+description: Simple clan tags displayed before player names.
+author: ClanTag
+
+commands:
+  clan:
+    description: Main clan command
+    usage: /clan <create|invite|leave> [args]
